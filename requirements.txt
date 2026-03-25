@@ -1,0 +1,4 @@
+# (Задача 1, Часть 3 и 4: зависимости для load_data.py и analyze.py)
+psycopg2-binary>=2.9
+pandas>=2.0
+matplotlib>=3.7
